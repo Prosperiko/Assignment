@@ -133,7 +133,7 @@ def calculate_exchange(amount, rate):
     return float(res) #converts my value to float
 
 print(calculate_exchange(100, 1580))
-#c
+#
 print(' ')
 print("=== Part B: Function with Default Parameters ===")
 #defined my function with a default value "NGN" but could also take optioal values
